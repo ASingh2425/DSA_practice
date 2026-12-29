@@ -1,0 +1,12 @@
+{
+  "code": "import java.util.Arrays;\n\nclass Solution {\n    public int threeSumClosest(int[] nums, int target) {\n        Arrays.sort(nums);\n        int closest = nums[0] + nums[1] + nums[2];\n\n        for (int i = 0; i < nums.length - 2; i++) {\n            int left = i + 1;\n            int right = nums.length - 1;\n\n            while (left < right) {\n                int sum = nums[i] + nums[left] + nums[right];\n\n                if (Math.abs(sum - target) < Math.abs(closest - target)) {\n                    closest = sum;\n                }\n\n                if (sum == target) {\n                    return sum;\n                } else if (sum < target) {\n                    left++;   // need a bigger sum\n                } else {\n                    right--;  // need a smaller sum\n                }\n            }\n        }\n        return closest;\n    }\n}",
+  "difficulty": "Medium",
+  "language": "java",
+  "memory": "45.2 MB",
+  "platform": "LeetCode",
+  "problemName": "3Sum Closest",
+  "problemNumber": "16",
+  "runtime": "17 ms",
+  "submissionDate": "2026-12-29T08:09:31.747Z",
+  "submissionUrl": "https://leetcode.com/problems/3sum-closest/submissions/2227233917/"
+}
