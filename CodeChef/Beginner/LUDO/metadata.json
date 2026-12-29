@@ -1,0 +1,10 @@
+{
+  "code": "# cook your dish here\nt = int(input())\n\nfor _ in range(t):\n    x = int(input())\n    print(\"YES\" if x == 6 else \"NO\")",
+  "difficulty": "Beginner",
+  "language": "python",
+  "platform": "CodeChef",
+  "problemName": "LUDO",
+  "problemNumber": "",
+  "submissionDate": "2026-12-29T08:15:27.317Z",
+  "submissionUrl": "https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/LUDO"
+}
